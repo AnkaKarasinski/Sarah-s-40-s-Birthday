@@ -24,7 +24,7 @@ button{border:0;border-radius:999px;background:linear-gradient(135deg,#e96fa7,#c
 button.secondary{background:#fff0f6;color:#b43e79;border:1px solid #f0c2d6;box-shadow:none}
 .actions{display:flex;flex-direction:column;align-items:center;margin-top:24px}.actions button{min-width:min(260px,100%)}
 .small{font-size:.88rem;color:#8d687b}
-.page{display:none;animation:fade .35s ease;scroll-margin-top:16px}.page.active{display:flex}
+.page{display:none;animation:fade .35s ease;scroll-margin-top:16px}.page.active{display:flex}body:not(.js) #seite1{display:flex}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .pig{font-size:3.3rem;margin-bottom:12px}
 .music{font-size:4rem;margin:10px}
@@ -127,6 +127,7 @@ button.secondary{background:#fff0f6;color:#b43e79;border:1px solid #f0c2d6;box-s
 </main>
 <script>
 (() => {
+  document.body.classList.add('js');
   const pages = Array.from(document.querySelectorAll('.page'));
   const fill = document.getElementById('progress-fill');
   const count = document.getElementById('page-count');
